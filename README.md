@@ -1,4 +1,6 @@
-- sistema de escenas
+features clave.
+
+- ✅ sistema de escenas
 - manejo de assets (texturas)
 - ui + estados globales (o controladores/maestros)
 
